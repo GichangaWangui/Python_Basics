@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ##PYTHON 101: YOUR COMPLETE BEGINNER'S GUIDE FROM SETUP TO RUNNING PROGRAMS
 
 ##OVERVIEW
@@ -21,3 +22,7 @@ Google_colab.png
 Python_Successful_Installation
 
 
+=======
+# Python_Basics
+Python programming basics 
+>>>>>>> 1ba310cf90ec080aeea815ae4ac1cf0160c4241d
